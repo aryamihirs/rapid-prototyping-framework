@@ -1,0 +1,20 @@
+# Prototypes - exclude all prototype implementations
+prototypes/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if any prototypes use npm)
+node_modules/
+
+# Environment files
+.env
+.env.local
